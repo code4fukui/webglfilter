@@ -1,39 +1,21 @@
 # webglfilter
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-This project provides a set of WebGL-based filters that can be applied to images and video streams. The filters include grayscale, mono, mosaic, and various convolution-based filters like box blur, Gaussian blur, sharpen, and edge detection.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-You can see a demo of the filters in action on the project's GitHub pages: [https://code4fukui.github.io/webglfilter/](https://code4fukui.github.io/webglfilter/)
+**Live demo**: https://code4fukui.github.io/webglfilter/
 
-## Features
-- Grayscale filter
-- Mono filter 
-- Mosaic filter
-- Convolution-based filters:
-  - Box Blur
-  - Gaussian Blur
-  - Sharpen
-  - Unsharpen
-  - Edge Detection
-  - Emboss
-- Supports applying filters to video streams
+## Technology Stack
 
-## Requirements
-This project requires a modern web browser that supports WebGL.
 
-## Usage
-To use the filters, you can import the relevant functions and shader sources from the corresponding JavaScript files. For example, to use the grayscale filter:
+## Installation & Setup
 
-```javascript
-import { init, filterImage } from './filter.js';
-import { getVertexShaderSource, getFragmentShaderSource } from './grayscale.js';
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/webglfilter/
 
-init(canvas, getVertexShaderSource(), getFragmentShaderSource());
-filterImage(canvas, videoElement);
-```
+## Contributing
 
-See the HTML files in the project for more usage examples.
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
